@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Neon Flow",
+  "description": "A high-octane fluid particle avoidance game with neon aesthetics and ethereal electronic sounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
